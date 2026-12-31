@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>منيو Factory Waffle — الإسكندرية، فيكتوريا</title>
+<meta name="description" content="منيو Factory Waffle، الإسكندرية — وافل بلجيكي وحلويات وكريب. اطلب على واتساب، توصيل ٢٤ ساعة.">
+<meta name="theme-color" content="#fff8ee">
+<meta property="og:title" content="منيو Factory Waffle — الإسكندرية، فيكتوريا">
+<meta property="og:description" content="منيو Factory Waffle، الإسكندرية — وافل بلجيكي وحلويات وكريب. اطلب على واتساب، توصيل ٢٤ ساعة.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8ee; --bg2:#fdf1e0; --card:#ffffff; --card2:#fff3e2;
+  --ink:#3d2413; --muted:#8a6a52; --accent:#e07a1f; --accent2:#a3541c;
+  --line:rgba(61,36,19,.14); --hero-ink:#fff8ee;
+  --r:22px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Cairo","Noto Kufi Arabic","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  font-size:16px; line-height:1.7;
+  overflow-x:hidden;
+}
+img,svg{max-width:100%}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.topbar{
+  position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:10px;
+  padding:10px 18px;background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.topbar .mark{
+  width:34px;height:34px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--accent);color:var(--hero-ink);font-weight:900;font-size:15px;
+}
+.topbar .t{font-weight:800;font-size:15px;line-height:1.2}
+.topbar .s{font-size:11px;color:var(--muted)}
+.topbar .wa{
+  margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;
+  background:var(--accent);color:var(--hero-ink);text-decoration:none;
+  font-weight:800;font-size:13px;padding:8px 12px;border-radius:999px;
+}
+.hero{position:relative;overflow:hidden;padding:34px 0 26px;background:var(--bg2)}
+.hero .glow{position:absolute;inset:0;pointer-events:none}
+.hero .inner{position:relative}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;
+  color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+  background:color-mix(in srgb, var(--accent) 8%, transparent);
+}
+.hero h1{
+  font-size:clamp(30px,9vw,44px);line-height:1.15;margin:14px 0 6px;font-weight:900;letter-spacing:-.5px;
+}
+.hero h1 .hl{color:var(--accent)}
+.hero .place{font-size:14px;color:var(--muted);font-weight:600}
+.hero p.tag{margin:12px 0 0;font-size:15px;color:var(--ink);opacity:.92;max-width:34ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.hero .meta span{
+  font-size:12px;font-weight:700;color:var(--ink);background:color-mix(in srgb, var(--card) 85%, transparent);
+  border:1px solid var(--line);border-radius:999px;padding:6px 11px;
+}
+.jump{
+  display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line);
+  background:var(--bg);
+}
+.jump a{
+  white-space:nowrap;text-decoration:none;font-size:13px;font-weight:700;color:var(--ink);
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;
+}
+.note{
+  margin:18px 0 0;display:flex;gap:9px;align-items:flex-start;
+  font-size:12.5px;color:var(--muted);background:color-mix(in srgb, var(--accent) 7%, transparent);
+  border:1px dashed var(--line);border-radius:16px;padding:11px 13px;
+}
+.note b{color:var(--ink);font-weight:800}
+section.menu{padding:26px 0 0}
+.sec-head{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.sec-head .ico{font-size:10px;line-height:1;color:var(--accent);transform:translateY(-2px)}
+.pin{display:inline-flex;width:14px;height:14px;vertical-align:-2px;margin-inline-end:5px;color:var(--accent)}
+.pin svg{width:14px;height:14px;display:block}
+.info{
+  flex:0 0 auto;width:16px;height:16px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);
+  font-size:11px;font-weight:900;line-height:15px;text-align:center;font-family:Georgia,serif;
+}
+.sec-head h2{font-size:20px;margin:0;font-weight:900}
+.sec-head .rule{flex:1;height:1px;background:var(--line)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:6px 14px;box-shadow:0 1px 0 rgba(255,255,255,.03) inset;
+}
+ul.items{list-style:none;margin:0;padding:0}
+ul.items li{padding:13px 0;border-bottom:1px dashed var(--line)}
+ul.items li:last-child{border-bottom:0}
+.row{display:flex;align-items:baseline;gap:8px}
+.row .name{font-weight:800;font-size:15.5px}
+.row .badge{
+  font-size:10.5px;font-weight:800;color:var(--hero-ink);background:var(--accent);
+  border-radius:6px;padding:2px 6px;flex:0 0 auto;transform:translateY(-1px);
+}
+.row .dots{flex:1;border-bottom:1px dotted var(--line);min-width:14px;transform:translateY(-4px)}
+.row .price{font-weight:900;font-size:15px;color:var(--accent);white-space:nowrap}
+.row .price small{font-size:11px;font-weight:700;color:var(--muted);margin-inline-start:3px}
+.desc{margin:3px 0 0;font-size:13px;color:var(--muted);line-height:1.6}
+.shop-notes{margin:24px 0 0;padding:0;list-style:none}
+.shop-notes li{
+  font-size:13px;color:var(--muted);padding:9px 0 9px 0;display:flex;gap:8px;align-items:flex-start;
+  border-bottom:1px solid var(--line);
+}
+.shop-notes li:last-child{border-bottom:0}
+.shop-notes li b{color:var(--ink)}
+.qr{
+  margin:28px 0 0;display:flex;gap:16px;align-items:center;
+  background:var(--card2);border:1px solid var(--line);border-radius:var(--r);padding:16px;
+}
+.qr .code{
+  flex:0 0 auto;width:104px;height:104px;background:#fff;border-radius:14px;padding:7px;display:grid;place-items:center;
+}
+.qr .code svg{width:100%;height:100%;display:block}
+.qr h3{margin:0 0 4px;font-size:15px;font-weight:900}
+.qr p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.55}
+.cta{margin:18px 0 0}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+  background:var(--accent);color:var(--hero-ink);font-weight:900;font-size:16px;
+  padding:15px 18px;border-radius:16px;
+}
+.btn.ghost{
+  background:transparent;color:var(--ink);border:1px solid var(--line);font-size:14px;font-weight:700;margin-top:9px;
+}
+.btn svg{width:20px;height:20px;flex:0 0 auto}
+.addr{
+  margin:14px 0 0;font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start;
+}
+footer{
+  margin-top:34px;padding:24px 0 110px;border-top:1px solid var(--line);
+  font-size:12.5px;color:var(--muted);text-align:center;line-height:1.9;
+}
+footer a{color:var(--accent);font-weight:800;text-decoration:none}
+footer .ams{font-weight:900;color:var(--ink)}
+.fab{
+  position:fixed;left:14px;right:14px;bottom:14px;z-index:50;
+  display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+  background:var(--accent);color:var(--hero-ink);font-weight:900;font-size:15px;
+  padding:13px 22px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.32);
+}
+.fab svg{width:19px;height:19px}
+.wa-ico{display:inline-block;width:18px;height:18px}
+@media (min-width:560px){
+  .hero h1{font-size:46px}
+  .fab{left:auto;right:24px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+  .reveal.in{opacity:1;transform:none}
+}
+
+.hero .glow{
+  background:
+    radial-gradient(110% 80% at 80% -20%, rgba(224,122,31,.22), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(61,36,19,.055) 0 14px, transparent 14px 28px),
+    repeating-linear-gradient(90deg, rgba(61,36,19,.055) 0 14px, transparent 14px 28px);
+}</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="mark">FW</div>
+  <div>
+    <div class="t">Factory Waffle</div>
+    <div class="s">وافل وحلويات</div>
+  </div>
+  <a class="wa" href="https://wa.me/201001889103?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D9%86%D9%8A%D9%88%20Factory%20Waffle" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.24 8.2Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.65.8-.8.96-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg><span>واتساب</span></a>
+</header>
+
+<div class="hero">
+  <div class="glow"></div>
+  <div class="inner wrap">
+    <span class="kicker">وافل وحلويات</span>
+    <h1>Factory Waffle</h1>
+    <div class="place"><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>الإسكندرية — فيكتوريا</div>
+    <p class="tag">وافل بلجيكي طازة على الطلب — وتوصيل ٢٤ ساعة في كل إسكندرية</p>
+    <div class="meta">
+      <span>المنيو</span>
+      <span>اطلب على واتساب</span>
+      <span>01001889103</span>
+    </div>
+  </div>
+</div>
+
+<nav class="jump"><a href="#s-2153">وافل</a><a href="#s-3304">ويتش وافل</a><a href="#s-6072">كريب وبرجر</a><a href="#s-1084">مشروبات</a></nav>
+
+<main class="wrap">
+  <div class="note"><span class="info">i</span><span><b>الأسعار والأصناف نهائية بعد تأكيدكم</b> — الصفحة دي نسخة تجريبية معمولة لكم، والأصناف والأسعار النهائية بتيجي منكم.</span></div>
+  <section class="menu" id="s-2153"><div class="sec-head"><span class="ico">◆</span><h2>وافل</h2><span class="rule"></span></div><div class="card"><ul class="items"><li><div class="row"><span class="name">وافل شوكولاتة</span><span class="badge">الأكثر طلبًا</span><span class="dots"></span><span class="price">50<small>ج.م</small></span></div><p class="desc">وافل بلجيكي سخن ومقرمش مغطى شوكولاتة كريمية</p></li><li><div class="row"><span class="name">وافل نوتيلا كلاسيك</span><span class="badge">الأكثر طلبًا</span><span class="dots"></span><span class="price">55<small>ج.م</small></span></div><p class="desc">نوتيلا طبقة سخية على وافل طازة</p></li><li><div class="row"><span class="name">وافل شوكولاتة بيضاء</span><span class="dots"></span><span class="price">50<small>ج.م</small></span></div><p class="desc">شوكولاتة بيضا كريمية على الوش</p></li><li><div class="row"><span class="name">وافل بلاك آند وايت</span><span class="dots"></span><span class="price">55<small>ج.م</small></span></div><p class="desc">شوكولاتة داكنة وبيضا مع بعض</p></li><li><div class="row"><span class="name">وافل كراميل</span><span class="dots"></span><span class="price">50<small>ج.م</small></span></div><p class="desc">صوص كراميل وكريمة مخفوقة</p></li><li><div class="row"><span class="name">وافل فراولة طازجة</span><span class="dots"></span><span class="price">50<small>ج.م</small></span></div><p class="desc">فراولة طازة على وافل سخن</p></li><li><div class="row"><span class="name">وافل توت أزرق</span><span class="dots"></span><span class="price">55<small>ج.م</small></span></div><p class="desc">توت أزرق حلو مع شوية حموضة</p></li><li><div class="row"><span class="name">وافل موز</span><span class="dots"></span><span class="price">50<small>ج.م</small></span></div><p class="desc">موز وقشطة وعسل</p></li><li><div class="row"><span class="name">وافل تفاح وقرفة</span><span class="dots"></span><span class="price">55<small>ج.م</small></span></div><p class="desc">تفاح بالقرفة — طعم دافي</p></li><li><div class="row"><span class="name">وافل مكسرات</span><span class="dots"></span><span class="price">60<small>ج.م</small></span></div><p class="desc">مكسرات مشكلة على الوش</p></li><li><div class="row"><span class="name">وافل فواكه</span><span class="dots"></span><span class="price">60<small>ج.م</small></span></div><p class="desc">فواكه طازة مشكلة وصوص</p></li><li><div class="row"><span class="name">وافل ميكس هوهز</span></div><p class="desc">خلطة البيت — اسألوا عنها</p></li><li><div class="row"><span class="name">وافل شوكولاتة كرسبي</span></div><p class="desc">شوكولاتة وقطع مقرمشة</p></li></ul></div></section><section class="menu" id="s-3304"><div class="sec-head"><span class="ico">◆</span><h2>ويتش وافل</h2><span class="rule"></span></div><div class="card"><ul class="items"><li><div class="row"><span class="name">ويتش وافل فراولة</span><span class="dots"></span><span class="price">35<small>ج.م</small></span></div><p class="desc">وافل محشي فراولة</p></li><li><div class="row"><span class="name">ويتش وافل آيس كريم</span><span class="badge">الأكثر طلبًا</span><span class="dots"></span><span class="price">40<small>ج.م</small></span></div><p class="desc">وافل سخن وآيس كريم بارد</p></li><li><div class="row"><span class="name">ويتش وافل شوكولاتة داكنة</span></div><p class="desc">محشي شوكولاتة داكنة</p></li><li><div class="row"><span class="name">ويتش وافل شوكولاتة بيضاء</span></div><p class="desc">محشي شوكولاتة بيضا</p></li><li><div class="row"><span class="name">ويتش وافل دارك آند وايت</span></div><p class="desc">الاتنين مع بعض</p></li><li><div class="row"><span class="name">ويتش وافل فواكه</span></div><p class="desc">فواكه طازة جوه الوافل</p></li><li><div class="row"><span class="name">ويتش وافل موز</span></div><p class="desc">موز وقشطة</p></li><li><div class="row"><span class="name">ويتش وافل مكسرات</span></div><p class="desc">مكسرات مشكلة</p></li></ul></div></section><section class="menu" id="s-6072"><div class="sec-head"><span class="ico">◆</span><h2>كريب وبرجر</h2><span class="rule"></span></div><div class="card"><ul class="items"><li><div class="row"><span class="name">كريب حلو</span></div><p class="desc">نوتيلا، شوكولاتة، فواكه — اختار الحشو</p></li><li><div class="row"><span class="name">كريب حادق</span></div><p class="desc">جبنة، فراخ، لحمة</p></li><li><div class="row"><span class="name">برجر</span><span class="badge">عرض</span><span class="dots"></span><span class="price">60<small>ج.م</small></span></div><p class="desc">عرض البرجر بـ60 جنيه</p></li><li><div class="row"><span class="name">سندويتش شاورما</span></div><p class="desc">شاورما في عيش طازة</p></li><li><div class="row"><span class="name">كفتة</span></div><p class="desc">سندويتش أو وجبة</p></li><li><div class="row"><span class="name">كبدة</span></div><p class="desc">سندويتش كبدة اسكندراني</p></li><li><div class="row"><span class="name">جمبري ريزو / فتة</span></div><p class="desc">ريزو جمبري أو فتة</p></li><li><div class="row"><span class="name">بطاطس</span></div><p class="desc">مقلية ومقرمشة</p></li></ul></div></section><section class="menu" id="s-1084"><div class="sec-head"><span class="ico">◆</span><h2>مشروبات</h2><span class="rule"></span></div><div class="card"><ul class="items"><li><div class="row"><span class="name">مياه</span></div></li><li><div class="row"><span class="name">مشروبات ساقعة</span></div><p class="desc">اسألوا على المتاح</p></li><li><div class="row"><span class="name">عصير</span></div><p class="desc">طازة حسب الموسم</p></li></ul></div></section>
+
+  <ul class="shop-notes"><li><b>•</b><span>التوصيل ٢٤ ساعة في كل إسكندرية — وبنقبل موبنيل كاش وفودافون كاش وإنستا باي.</span></li><li><b>•</b><span>الوافل بيتحضّر على الطلب، فخدوا في حسابكم دقايق التحضير في وقت الزحمة.</span></li></ul>
+
+  <div class="qr">
+    <div class="code"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#3d2413" d="M0 0.5h7m1 0h1m2 0h2m5 0h4m1 0h1m2 0h7m-33 1h1m5 0h1m1 0h2m1 0h2m1 0h1m2 0h2m2 0h1m1 0h1m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m2 0h4m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m4 0h1m1 0h2m3 0h1m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h1m4 0h6m4 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m2 0h1m2 0h5m3 0h1m1 0h1m-25 1h1m1 0h2m1 0h3m1 0h1m2 0h1m1 0h4m3 0h1m1 0h1m2 0h1m2 0h1m1 0h2m-32 1h1m3 0h1m1 0h2m1 0h4m2 0h5m1 0h2m2 0h2m1 0h2m1 0h1m-33 1h5m1 0h3m1 0h1m2 0h1m2 0h1m1 0h1m4 0h3m1 0h3m1 0h2m-32 1h2m1 0h2m1 0h2m2 0h1m6 0h3m3 0h1m1 0h2m1 0h1m2 0h1m-30 1h2m1 0h4m1 0h1m2 0h3m1 0h2m3 0h3m1 0h3m1 0h2m-32 1h2m9 0h1m1 0h1m4 0h1m4 0h1m5 0h2m-32 1h1m1 0h2m1 0h4m1 0h2m5 0h3m1 0h2m3 0h2m1 0h1m-28 1h4m2 0h1m3 0h1m1 0h2m2 0h5m2 0h3m1 0h2m-30 1h1m2 0h5m5 0h1m1 0h1m1 0h1m1 0h4m1 0h2m1 0h3m-30 1h1m3 0h1m1 0h1m1 0h1m1 0h2m2 0h1m5 0h3m1 0h2m1 0h2m1 0h2m-32 1h1m3 0h2m2 0h1m4 0h2m2 0h1m1 0h3m2 0h1m1 0h2m1 0h1m-31 1h1m3 0h1m2 0h1m3 0h2m4 0h1m1 0h2m1 0h1m5 0h1m2 0h1m-31 1h2m2 0h2m2 0h8m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m1 0h1m-33 1h1m1 0h4m2 0h4m3 0h2m1 0h3m1 0h2m2 0h1m2 0h2m1 0h1m-30 1h1m1 0h2m1 0h1m2 0h3m1 0h1m2 0h1m1 0h1m2 0h2m1 0h2m3 0h2m-32 1h2m1 0h2m2 0h5m2 0h1m2 0h1m1 0h1m2 0h1m3 0h3m1 0h2m-33 1h1m1 0h1m1 0h1m1 0h3m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h5m2 0h1m-24 1h2m1 0h6m2 0h1m4 0h1m3 0h2m-30 1h7m1 0h2m2 0h1m3 0h4m1 0h1m1 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h2m2 0h1m1 0h11m3 0h4m-32 1h1m1 0h3m1 0h1m2 0h2m3 0h1m1 0h13m1 0h1m-31 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h2m3 0h1m1 0h2m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m4 0h3m1 0h1m1 0h1m1 0h2m2 0h2m-28 1h1m5 0h1m2 0h1m2 0h1m1 0h1m2 0h2m1 0h1m1 0h3m1 0h3m3 0h1m-33 1h7m1 0h1m1 0h1m2 0h1m3 0h3m1 0h1m1 0h1m4 0h3"/></svg>
+</div>
+    <div>
+      <h3>المنيو على موبايلك</h3>
+      <p>امسح الكود بكاميرا الموبايل، المنيو يفتح على طول من غير تطبيق. ينفع تطبعوه وتحطوه على الترابيزة.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="https://wa.me/201001889103?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D9%86%D9%8A%D9%88%20Factory%20Waffle" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.24 8.2Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.65.8-.8.96-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg><span>اطلب على واتساب — 01001889103</span></a>
+    <a class="btn ghost" href="https://maps.google.com/?q=%D9%81%D9%8A%D9%83%D8%AA%D9%88%D8%B1%D9%8A%D8%A7%D8%8C%20%D8%AC%D9%85%D8%A7%D9%84%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D8%8C%20%D8%A8%D8%AC%D9%88%D8%A7%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%B7%D9%8A%D8%A8%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>الاتجاهات على الخريطة</span></a>
+    <p class="addr"><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span>فيكتوريا، جمال عبد الناصر، بجوار مستشفى طيبة — الإسكندرية</span></p>
+  </div>
+</main>
+
+<footer class="wrap">
+  نسخة تجريبية من <span class="ams">AMS Designs</span><br>
+  <a href="https://ams-designs-eg.github.io/ams-portfolio/" rel="noopener">شوف باقي شغلنا</a><br>
+  <span style="opacity:.75">صفحة تجريبية لعرض شكل المنيو — الأصناف والأسعار النهائية بعد تأكيد المحل.</span>
+</footer>
+
+<a class="fab" href="https://wa.me/201001889103?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D9%86%D9%8A%D9%88%20Factory%20Waffle" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.26.86 5.82 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.2-8.24 8.2Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12-.17.25-.65.8-.8.96-.15.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.57c.12.17 1.75 2.68 4.25 3.76.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg><span>اطلب على واتساب</span></a>
+</body>
+</html>
